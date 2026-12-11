@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-PrestamoBibliotecaApplication<edu.diaz-prestamoBiblioteca>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "edu.diaz.prestamoBiblioteca.PrestamoBibliotecaApplication",
+            "projectName": "edu.diaz-prestamoBiblioteca",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
