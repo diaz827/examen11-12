@@ -22,7 +22,7 @@ public class Libro {
     @Column
     private String titulo;
 
-    @OneToMany(mappedBy = "libros_id")
+    @OneToMany(mappedBy = "libro_id")
     private List<Prestamo> prestamos = new ArrayList<>();
 
     public Libro() {
