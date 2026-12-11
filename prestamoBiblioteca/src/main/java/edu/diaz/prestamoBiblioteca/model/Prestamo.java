@@ -63,20 +63,20 @@ public class Prestamo {
         this.dias = dias;
     }
 
-    public Usuario getUsuario() {
+    public Usuario getUsuario_id() {
         return usuario_id;
     }
 
-    public void setUsuario(Usuario usuario) {
-        this.usuario_id = usuario;
+    public void setUsuario_id(Usuario usuario_id) {
+        this.usuario_id = usuario_id;
     }
 
-    public Libro getLibro() {
+    public Libro getLibro_id() {
         return libro_id;
     }
 
-    public void setLibro(Libro libro) {
-        this.libro_id = libro;
+    public void setLibro_id(Libro libro_id) {
+        this.libro_id = libro_id;
     }
 
     

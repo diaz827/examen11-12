@@ -28,7 +28,7 @@ public class Usuario {
     public Usuario() {
     }
 
-    public Usuario(Long id, String nombre) {
+    public Usuario(String nombre) {
         this.nombre = nombre;
     }
 
@@ -56,6 +56,6 @@ public class Usuario {
         this.prestamos = prestamos;
     }
 
-        
+    
 
 }
