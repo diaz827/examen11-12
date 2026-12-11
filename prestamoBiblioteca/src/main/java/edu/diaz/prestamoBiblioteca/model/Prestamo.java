@@ -26,17 +26,12 @@ public class Prestamo {
     private int dias;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    private Usuario usuario_id;
+    private Usuario usuario;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    private Libro libro_id;
+    private Libro libro;
 
     public Prestamo() {
-    }
-
-    public Prestamo(LocalDate fecha, int dias) {
-        this.fecha = fecha;
-        this.dias = dias;
     }
 
     public Long getId() {
@@ -63,22 +58,22 @@ public class Prestamo {
         this.dias = dias;
     }
 
-    public Usuario getUsuario_id() {
-        return usuario_id;
+    public Usuario getUsuario() {
+        return usuario;
     }
 
-    public void setUsuario_id(Usuario usuario_id) {
-        this.usuario_id = usuario_id;
+    public void setUsuario(Usuario usuario) {
+        this.usuario = usuario;
     }
 
-    public Libro getLibro_id() {
-        return libro_id;
+    public Libro getLibro() {
+        return libro;
     }
 
-    public void setLibro_id(Libro libro_id) {
-        this.libro_id = libro_id;
+    public void setLibro(Libro libro) {
+        this.libro = libro;
     }
-
+    
     
     
 }
