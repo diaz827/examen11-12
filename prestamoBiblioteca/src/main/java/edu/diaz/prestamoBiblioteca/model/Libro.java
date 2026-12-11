@@ -19,18 +19,17 @@ public class Libro {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(unique = true)
+    @Column
     private String titulo;
 
-    @OneToMany(mappedBy = "libro")
+    @OneToMany(mappedBy = "libros")
     private List<Prestamo> prestamos = new ArrayList<>();
 
     public Libro() {
     }
 
-    public Libro(String titulo, List<Prestamo> prestamos) {
+    public Libro(String titulo) {
         this.titulo = titulo;
-        this.prestamos = prestamos;
     }
 
     public Long getId() {
@@ -58,5 +57,5 @@ public class Libro {
     }
 
     
-    
+
 }

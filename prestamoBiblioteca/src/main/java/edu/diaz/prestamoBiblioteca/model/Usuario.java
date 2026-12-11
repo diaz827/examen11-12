@@ -21,14 +21,14 @@ public class Usuario {
 
     @Column
     private String nombre;
-    
-    @OneToMany(mappedBy = "usuario")
-    private List<Prestamo> prestamos = new ArrayList<>();
+
+    @OneToMany(mappedBy = "usuarios")
+    private List<Prestamo> prestamo = new ArrayList<>();
 
     public Usuario() {
     }
 
-    public Usuario(String nombre) {
+    public Usuario(Long id, String nombre) {
         this.nombre = nombre;
     }
 
@@ -56,6 +56,6 @@ public class Usuario {
         this.prestamos = prestamos;
     }
 
-    
+        
 
 }
