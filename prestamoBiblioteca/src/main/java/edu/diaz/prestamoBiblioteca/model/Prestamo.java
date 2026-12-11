@@ -26,10 +26,10 @@ public class Prestamo {
     private int dias;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    private Usuario usuarios;
+    private Usuario usuarios_id;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    private Libro libros;
+    private Libro libros_id;
 
     public Prestamo() {
     }
@@ -64,19 +64,19 @@ public class Prestamo {
     }
 
     public Usuario getUsuario() {
-        return usuarios;
+        return usuarios_id;
     }
 
     public void setUsuario(Usuario usuario) {
-        this.usuarios = usuario;
+        this.usuarios_id = usuario;
     }
 
     public Libro getLibro() {
-        return libros;
+        return libros_id;
     }
 
     public void setLibro(Libro libro) {
-        this.libros = libro;
+        this.libros_id = libro;
     }
 
     
